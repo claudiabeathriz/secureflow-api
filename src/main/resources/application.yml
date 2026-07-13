@@ -1,13 +1,12 @@
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/secureflow
-    username: postgres
-    password: postgres123
+    username: secureflow_user
+    password: secureflow_pass
 
   jpa:
     hibernate:
       ddl-auto: update
-    open-in-view: false
 
     show-sql: true
 
