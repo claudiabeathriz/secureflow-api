@@ -1,4 +1,9 @@
 package com.secureflow.secureflow_api.exception;
 
-public class ApiError {
+import java.time.LocalDateTime;
+
+public record ApiError(
+        String message,
+        LocalDateTime timestamp
+) {
 }
